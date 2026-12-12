@@ -12,7 +12,7 @@ If you assemble a desktop from separate parts, each part ships its own idea of "
 |---|---|---|
 | [noir-palette](https://github.com/noir-desktop/noir-palette) | Terminal Noir: one palette, generated into ports for more than 20 apps (Ghostty, Neovim, VS Code, GTK, btop and others) | `0.4.0`, before 1.0 |
 | [noir-launcher](https://github.com/noir-desktop/noir-launcher) | One Wayland shortcut for apps, quick math and your own dotfiles scripts. Rust and GTK4 | Alpha |
-| noir-shell | A Quickshell shell for Umbriel: bottom bar, system panels, calendar and notifications | Early development, not public yet |
+| [noir-shell](https://github.com/noir-desktop/noir-shell) | A Quickshell shell for Umbriel/Niri: bottom bar, system panels, calendar and notifications | Early development, not public yet |
 
 ## Who it is for
 

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Noir Desktop - n.</title>
+  <rect width="1024" height="1024" fill="#0B0B0C"/>
+  <g transform="translate(-66 -58)">
+    <path d="M300 760 V592 A212 212 0 0 1 724 592 V760 H628 V592 A116 116 0 0 0 396 592 V760 Z" fill="#F4F4F5"/>
+    <rect x="300" y="380" width="96" height="380" fill="#F4F4F5"/>
+    <rect x="760" y="664" width="96" height="96" fill="#F5A623"/>
+  </g>
+</svg>

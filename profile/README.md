@@ -1,6 +1,6 @@
 # Noir Desktop
 
-A Wayland desktop where the shell, launcher, lock screen and colors are made together. Near-black, one amber accent.
+An ecosystem for Wayland, built with Quickshell and Rust, for Umbriel and Niri. Near-black, one amber accent.
 
 ## Why
 

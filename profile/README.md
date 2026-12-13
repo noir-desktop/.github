@@ -1,18 +1,10 @@
 # Noir Desktop
 
-A Wayland desktop for Linux where the shell, the launcher and the colors are made together. Near-black surfaces, one amber accent.
+A Wayland desktop where the shell, launcher, lock screen and colors are made together. Near-black, one amber accent.
 
 ## Why
 
 If you assemble a desktop from separate parts, each part ships its own idea of "dark". A color change then means editing a dozen config files, and some always get missed. A general-purpose launcher or shell adds features you maintain and trust without using. Noir Desktop keeps each app small and draws every color from one palette.
-
-## Projects
-
-| Repository | What it is | Status |
-|---|---|---|
-| [noir-palette](https://github.com/noir-desktop/noir-palette) | Terminal Noir: one palette, generated into ports for more than 20 apps (Ghostty, Neovim, VS Code, GTK, btop and others) | `0.4.0`, before 1.0 |
-| [noir-launcher](https://github.com/noir-desktop/noir-launcher) | One Wayland shortcut for apps, quick math and your own dotfiles scripts. Rust and GTK4 | Alpha |
-| [noir-shell](https://github.com/noir-desktop/noir-shell) | A Quickshell shell for Umbriel/Niri: bottom bar, system panels, calendar and notifications | Early development, not public yet |
 
 ## Who it is for
 

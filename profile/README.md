@@ -8,7 +8,7 @@ If you assemble a desktop from separate parts, each part ships its own idea of "
 
 ## Who it is for
 
-These are personal projects, built for one setup: CachyOS with the [Umbriel](https://github.com/noctalia-dev/umbriel) and [Niri](https://github.com/YaLTeR/niri) compositors, both implemented and tested. Other Wayland setups may work, but they are not tested. The goal is a desktop that fits its maintainer, not feature parity with larger shells.
+These are personal projects, built for one setup: CachyOS, with both compositors implemented and tested. Other Wayland setups may work, but they are not tested. The goal is a desktop that fits its maintainer, not feature parity with larger shells.
 
 ## Principles
 

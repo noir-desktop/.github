@@ -8,7 +8,7 @@
 
 Built with [Quickshell](https://quickshell.org) and [Rust](https://www.rust-lang.org). Near-black, one amber accent.
 
-[![Website](https://img.shields.io/badge/WEBSITE-NOIR--DESKTOP.WEB.APP-F5A623?labelColor=18181B&style=flat-square)](https://noir-desktop.web.app)
+[![Website](https://img.shields.io/badge/WEBSITE-NOIR--DESKTOP.DEV-F5A623?labelColor=18181B&style=flat-square)](https://noir-desktop.dev)
 [![License](https://img.shields.io/badge/LICENSE-MIT-F5A623?labelColor=18181B&style=flat-square)](https://opensource.org/license/mit)
 
 </div>

@@ -1,6 +1,17 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/noir-desktop/.github/main/branding/avatar.png" width="160" height="160" alt="Noir Desktop logo: a white n with an amber dot on near-black">
+
 # Noir Desktop
 
-An ecosystem for Wayland, built with Quickshell and Rust, for Umbriel and Niri. Near-black, one amber accent.
+**An ecosystem for Wayland, for Umbriel and Niri.**
+
+Built with [Quickshell](https://quickshell.org) and [Rust](https://www.rust-lang.org). Near-black, one amber accent.
+
+[![Website](https://img.shields.io/badge/WEBSITE-NOIR--DESKTOP.WEB.APP-F5A623?labelColor=18181B&style=flat-square)](https://noir-desktop.web.app)
+[![License](https://img.shields.io/badge/LICENSE-MIT-F5A623?labelColor=18181B&style=flat-square)](https://opensource.org/license/mit)
+
+</div>
 
 ## Why
 

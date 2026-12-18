@@ -7,5 +7,6 @@
       "bump-minor-pre-major": true,
       "include-v-in-tag": true
     }
-  }
+  },
+  "bootstrap-sha": "d76de35d25d8447598abeda316610ad12a5dbe25"
 }

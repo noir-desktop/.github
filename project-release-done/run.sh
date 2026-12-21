@@ -7,6 +7,11 @@ set -eo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 GH="${GH:-gh}"
 
+if [ -z "$GH_TOKEN" ]; then
+  echo "::error title=PROJECT_TOKEN is missing::Set the PROJECT_TOKEN organization secret (a token with the project scope) and give this repository access to it. No board item was moved and no issue was closed." >&2
+  exit 1
+fi
+
 QUERY='query($owner: String!, $number: Int!, $endCursor: String) {
   organization(login: $owner) { projectV2(number: $number) {
     id
@@ -16,7 +21,7 @@ QUERY='query($owner: String!, $number: Int!, $endCursor: String) {
       nodes {
         id
         fieldValueByName(name: "Status") { ... on ProjectV2ItemFieldSingleSelectValue { name } }
-        content { ... on Issue { number state repository { nameWithOwner } } }
+        content { ... on Issue { number state body repository { nameWithOwner } } }
       }
     }
   } }
@@ -43,6 +48,10 @@ fi
 moves="$(printf '%s' "$pages" \
   | jq -s '[.[].data.organization.projectV2.items.nodes[]]' \
   | jq -c --arg repo "$REPO" --argjson refs "$refs" -f "$HERE/select.jq")"
+
+held="$(printf '%s' "$moves" | jq -c '[.[] | select(.held)]')"
+moves="$(printf '%s' "$moves" | jq -c '[.[] | select(.held | not)]')"
+printf '%s' "$held" | jq -r '.[] | "::warning title=Issue #\(.number) not released::Task checkboxes are still open, so the issue stays in \(.from) and open."'
 
 count="$(printf '%s' "$moves" | jq 'length')"
 echo "release: $count item(s) of $REPO go to Done"

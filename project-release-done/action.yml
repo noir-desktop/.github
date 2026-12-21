@@ -1,0 +1,40 @@
+name: Move released items to Done
+description: Move the Noir Desktop board items finished by a release to Done.
+
+inputs:
+  token:
+    description: Token with the project scope on the organization (not the default GITHUB_TOKEN).
+    required: true
+  owner:
+    description: Organization that owns the board.
+    default: noir-desktop
+  number:
+    description: Board number.
+    default: "2"
+  repo:
+    description: Repository whose items move, as owner/name.
+    default: ${{ github.repository }}
+  tag:
+    description: The release tag just created (used to read the issues its commits close).
+    default: ""
+  issues-token:
+    description: Token that can close issues in the repository. The default is the workflow token, which needs issues write.
+    default: ${{ github.token }}
+  dry-run:
+    description: Print the moves and change nothing.
+    default: "0"
+
+runs:
+  using: composite
+  steps:
+    - name: Move items
+      shell: bash
+      env:
+        GH_TOKEN: ${{ inputs.token }}
+        OWNER: ${{ inputs.owner }}
+        NUMBER: ${{ inputs.number }}
+        REPO: ${{ inputs.repo }}
+        TAG: ${{ inputs.tag }}
+        ISSUES_TOKEN: ${{ inputs.issues-token }}
+        DRY_RUN: ${{ inputs.dry-run }}
+      run: ${{ github.action_path }}/run.sh

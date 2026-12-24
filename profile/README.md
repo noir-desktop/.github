@@ -4,7 +4,7 @@
 
 # Noir Desktop
 
-**An ecosystem for Wayland, for Umbriel and Niri.**
+**An ecosystem for Wayland, for Umbriel, Niri and Hyprland.**
 
 Built with [Quickshell](https://quickshell.org) and [Rust](https://www.rust-lang.org). Near-black, one amber accent.
 
